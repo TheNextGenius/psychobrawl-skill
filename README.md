@@ -1,20 +1,31 @@
 # PsychoBrawl Animation
 
-**A production skill for cinematic stick-figure shorts about boxing and sports psychology.**
+**The production workflow behind PsychoBrawl's stick-figure films, boxing stories, and psychology shorts.**
 
-Made by [TheNextGenius](https://github.com/TheNextGenius) for PsychoBrawl.
+Made by [TheNextGenius](https://github.com/TheNextGenius).
 
-Give an agent a story brief and use the skill to take it from script to finished video. It covers shot planning, expressive character animation, painted environments, voice casting, mobile captions, music, foley, and a verified MP4 export.
+Give an agent a brief or a reference clip. The skill guides frame-by-frame reference study, script and shot planning, character and camera animation, illustrated settings, narration and dialogue, mobile captions, music, foley, and a checked export.
 
-## See what it makes
+## Featured film · After the Drop
 
-*The Red Stool* is a 75-second boxing short. After a standing count, June returns to her corner and spots her dad in the crowd. Coach Mae asks her what she needs. The film uses distinct character silhouettes, painted sets, Kokoro dialogue, and an original score.
+Mara keeps replaying the baton she dropped in a relay final. When her brother makes the same mistake under a railway bridge, she has to decide what to say to him. The 86-second film brings together animated races, painted environments, distinct character voices, and a sound cue that links the two mistakes.
 
-| In the ring | The red corner | After the bout |
+| The relay final | Under the railway bridge | Back on the track |
 | :---: | :---: | :---: |
-| <img src="assets/the-red-stool-ring.jpg" alt="Two animated boxers under the arena lights" width="184"> | <img src="assets/the-red-stool-corner.jpg" alt="Coach Mae kneels beside June at the red stool" width="184"> | <img src="assets/the-red-stool-hallway.jpg" alt="June and her dad exchange paper cups in the hallway" width="184"> |
+| <img src="assets/after-the-drop.jpg" alt="Two stick-figure runners cross a floodlit track in the rain" width="180"> | <img src="assets/after-the-drop-bridge.jpg" alt="Mara crouches to talk at eye level with her brother under a bridge" width="180"> | <img src="assets/after-the-drop-return.jpg" alt="Mara and her teammate approach a baton handoff on the sunset track" width="180"> |
 
-[**Play or download the 14-second MP4 sample**](assets/the-red-stool-sample.mp4?raw=true). The clip follows June and Mae in the corner, with the original dialogue, captions, and sound mix.
+[**Watch or download the complete film**](assets/after-the-drop.mp4?raw=true) · 86 seconds · 720p vertical showcase encode.
+
+## Project gallery
+
+| Project | What it demonstrates | Preview |
+| --- | --- | --- |
+| *The Red Stool* | Boxing character drama that moves from an arena to a private family moment | [Scene clip](assets/the-red-stool-sample.mp4?raw=true) · [Ring](assets/the-red-stool-ring.jpg) · [Corner](assets/the-red-stool-corner.jpg) · [Hallway](assets/the-red-stool-hallway.jpg) |
+| *Last Train* | Action-led rooftop sparring, silhouette choreography, and camera movement | [Scene clip](assets/last-train-sample.mp4?raw=true) · [Frame](assets/last-train.jpg) |
+| *One More Coin* | A short story about the sunk cost fallacy with a prop-driven turning point | [Complete short](assets/one-more-coin.mp4?raw=true) · [Frame](assets/one-more-coin.jpg) |
+| *The First Number* | An anchoring vignette built around a single number | [Frame](assets/the-first-number.jpg) |
+| *Everybody Saw That* | A short about the spotlight effect told through an awkward gym moment | [Frame](assets/spotlight-effect.jpg) |
+| *The Counter That Never Came* | A boxing story told through anticipation and reaction | [Frame](assets/counter.jpg) |
 
 ## Install
 
@@ -30,12 +41,16 @@ For a manual Codex project install, copy `skills/psychobrawl-animation` into you
 
 Give the agent a subject, a situation, and any constraints on runtime, format, or tone.
 
-> Use $psychobrawl-animation to make a 75-second original boxing short about a fighter who freezes when the crowd goes quiet. Use expressive stick figures, three distinct environments, dialogue, and a 1080p vertical MP4.
+> Use $psychobrawl-animation to make a 45-second psychology short about why we keep paying for a bad decision. Use a character-driven setup, an animated prop close-up, and a mobile-friendly vertical export.
 
-The default export is 1080 × 1920 at 30 fps. The agent uses the image, voice, and animation tools available in its environment. The included exporter takes numbered PNG frames and a finished audio mix, encodes H.264 video with stereo AAC, then checks the output. It requires Python 3, FFmpeg, and FFprobe.
+> Use $psychobrawl-animation to make an original dialogue-led boxing short. Show the same arena from the ring and the corner, then end outside the venue. Use Kokoro voices and an original score.
 
-## Included
+The skill defaults to 1080 × 1920 at 30 fps for shorts and uses the image, voice, and animation tools available to the agent. The bundled utilities need Python 3, FFmpeg, and FFprobe.
 
-- [Skill instructions](skills/psychobrawl-animation/SKILL.md) for writing, staging, animating, scoring, and delivering a short.
-- [Production guide](skills/psychobrawl-animation/references/production.md) with a sample shot plan and checks for movement, captions, and audio.
-- [MP4 exporter](skills/psychobrawl-animation/scripts/export_mp4.py) for a repeatable encode from numbered frames and a stereo mix.
+## Workflow and tools
+
+- [Skill instructions](skills/psychobrawl-animation/SKILL.md) from story brief to delivery.
+- [Format and reference guide](skills/psychobrawl-animation/references/formats.md) for sports narratives, fictional action, boxing psychology, and concept shorts.
+- [Production guide](skills/psychobrawl-animation/references/production.md) covering shot plans, performance, sound, and typography.
+- [Reference frame indexer](skills/psychobrawl-animation/scripts/reference_frames.py) for a timestamped CSV and optional contact sheets.
+- [MP4 exporter](skills/psychobrawl-animation/scripts/export_mp4.py) for a checked H.264 and stereo AAC encode from numbered frames and a finished mix.

@@ -1,13 +1,17 @@
 ---
 name: psychobrawl-animation
-description: Produce original cinematic stick-figure shorts about sports psychology, boxing stories, and human decisions. Use for planning and rendering a finished narrated film with expressive character animation, painted environments, mobile captions, original music, and foley.
+description: Create original cinematic stick-figure videos for PsychoBrawl-style psychology explainers, boxing stories, sports action, and dialogue-led films. Use for frame-by-frame reference analysis, character and camera animation, painted environments, Kokoro narration, mobile captions, sound design, and checked video export.
 metadata:
   author: TheNextGenius
 ---
 
 # PsychoBrawl Animation
 
-Create a film with a clear character decision and a visible consequence. Default to a 1080 × 1920, 30 fps MP4 for a short-form brief. Use a longer runtime when the story needs it. Use the user's aspect ratio, delivery format, and soundtrack preferences when given.
+Create a film with a clear character decision and a visible consequence. Default to a 1080 × 1920, 30 fps MP4 for a short-form brief. For a long-form or landscape brief, carry the requested aspect ratio through framing, caption placement, and export. Use a longer runtime when the story needs it. Use the user's aspect ratio, delivery format, and soundtrack preferences when given.
+
+## Pick a format and study references
+
+Use [the format guide](references/formats.md) to select the story structure and level of motion the brief needs. For an attached reference, index decoded frames with `scripts/reference_frames.py` and review poses, pacing, staging, camera, cuts, and sound. Use the observations to shape an original scene.
 
 ## Write and time the story
 

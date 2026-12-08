@@ -27,3 +27,13 @@ The rows above illustrate selected edits from *The Red Stool*. In a production t
 - Run foley and score independently. Keep the impact visible and audible on the same beat. Mix the dialogue for phone speakers and listen once through headphones for distracting noise or clipped tails.
 - Try a caption against the brightest and darkest plates. Prefer two short lines over a small, long line. Keep the last word clear of any platform interface and avoid covering faces, gloves, and held objects.
 - Scrub at each cut, play through the finished file with sound, and verify that the final frame and music resolve as intended.
+
+## Example edit from After the Drop
+
+| Range | Edit | What carries the audience |
+| --- | --- | --- |
+| 00:00–00:11 | Rainy relay final | Follow the runners, then cut close to the spinning baton. Time the visible contacts and metallic sound together. |
+| 00:11–00:25 | Kitchen the next morning | Put the failed handoff on a phone. Keep the replay action inside the screen and give the real characters contrasting eyelines and silhouettes. |
+| 00:25–01:02 | Practice under the railway bridge | Give the two drops a recognizable sound. Alternate running coverage, a held exchange at eye level, and an overhead train insert. |
+| 01:02–01:16 | Return to the relay | Reuse the arena geography with a warmer light. Keep a single baton visible and track its hand-to-hand transfer across adjacent frames. |
+| 01:16–01:26 | Practice again | Return to the handmade line. Give the last dialogue its own beat and let the frame remain after the runners leave. |
