@@ -1,0 +1,36 @@
+---
+name: psychobrawl-animation
+description: Produce original cinematic stick-figure shorts about sports psychology, boxing stories, and human decisions. Use for planning and rendering a finished narrated film with expressive character animation, painted environments, mobile captions, original music, and foley.
+metadata:
+  author: TheNextGenius
+---
+
+# PsychoBrawl Animation
+
+Create a film with a clear character decision and a visible consequence. Default to a 1080 × 1920, 30 fps MP4 for a short-form brief. Use a longer runtime when the story needs it. Use the user's aspect ratio, delivery format, and soundtrack preferences when given.
+
+## Write and time the story
+
+1. Write a premise in one sentence. Give the lead a concrete want, a reason to hesitate, and a choice the audience can see. In a sport story, the choice can happen in the corner, before the bell, or after the crowd has left.
+2. Draft narration, dialogue, and beats without dialogue. Give each character a voice the listener can identify on a phone speaker. Use Kokoro if available and requested or accepted. Generate the speech in short takes and time the cut from measured audio lengths, including pauses.
+3. Make a shot sheet with start and end times, setting, shot size, actor pose, dialogue, camera movement, exact foley cues, and transition. Use [the production reference](references/production.md) for shot planning, motion, and audio. Develop a draft from one brief without asking for routine creative approvals.
+
+## Build and animate
+
+- Make original painted environment plates with visible ground planes, enough overlap for camera moves, and open space around the cast. Use the available image tool where suitable. Keep useful props on separate layers so a hand can carry or release them.
+- Draw characters as expressive stick figures with distinctive silhouettes. Keep hair, clothing, stance, and height consistent across shots. Animate breath, gaze, limbs, hair follow-through, contact shadows, and lip movement at the level the shot can show.
+- Block readable silhouettes, prop contacts, weight shifts, and screen direction at thumbnail size before adding particles, camera shake, or texture. Use wide shots for geography and tight shots for reactions, object details, and silence.
+- Compose captions as short spoken phrases. Keep important details clear of the caption region. Use warm italic emphasis sparingly and a soft translucent shadow behind caption text. Check the typography on both bright and dark frames.
+- Score the arc with a recurring motif, a rhythmic bed where the pace calls for it, and room for dialogue. Place foley on visible action frames and lower the bed under speech. Use original or appropriately licensed audio and imagery.
+
+## Render and deliver
+
+1. Render a contact sheet around edits and story beats. Check gaze, props, shadow placement, legibility, and that camera moves preserve the intended composition.
+2. Render the complete picture and stereo mix. For numbered PNG frames and a mixed WAV, use the bundled script:
+
+   ```sh
+   python3 scripts/export_mp4.py frames mix.wav film.mp4
+   ```
+
+   Frame files use `frame-000000.png`, starting at zero. Use `--fps` and `--size` if the brief changes the format. The script needs Python 3, FFmpeg with libx264 and AAC, and FFprobe. It checks stream properties and decodes the finished MP4 before saving it.
+3. Spot-check the encoded film in motion, especially lip sync, handoffs, impact cuts, and the last line. Deliver the finished file with the duration and resolution. When using a private video player, verify playback seeking and a complete download. Publish externally only when the user asks.
