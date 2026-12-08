@@ -16,7 +16,7 @@ Use [the format guide](references/formats.md) to select the story structure and 
 ## Write and time the story
 
 1. Write a premise in one sentence. Give the lead a concrete want, a reason to hesitate, and a choice the audience can see. In a sport story, the choice can happen in the corner, before the bell, or after the crowd has left.
-2. Draft narration, dialogue, and beats without dialogue. Give each character a voice the listener can identify on a phone speaker. Use Kokoro if available and requested or accepted. Generate the speech in short takes and time the cut from measured audio lengths, including pauses.
+2. Draft narration, dialogue, and beats without dialogue. Give each character a voice the listener can identify on a phone speaker. **Default to Kokoro-82M for all generated narration and dialogue**, even when a voice model is absent from the brief. Use a supplied recording, a different requested voice model, or silence when the brief calls for it. Use the existing Kokoro setup or follow the [Kokoro guide](references/kokoro.md) and run `scripts/render_kokoro.py`. If Kokoro cannot run in the available environment, surface that limitation before changing the voice plan. Generate speech in short takes and time the cut from measured audio lengths, including pauses.
 3. Make a shot sheet with start and end times, setting, shot size, actor pose, dialogue, camera movement, exact foley cues, and transition. Use [the production reference](references/production.md) for shot planning, motion, and audio. Develop a draft from one brief without asking for routine creative approvals.
 
 ## Build and animate

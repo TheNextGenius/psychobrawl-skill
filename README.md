@@ -4,7 +4,7 @@
 
 Made by [TheNextGenius](https://github.com/TheNextGenius).
 
-Give an agent a brief or a reference clip. The skill guides frame-by-frame reference study, script and shot planning, character and camera animation, illustrated settings, narration and dialogue, mobile captions, music, foley, and a checked export.
+Give an agent a brief or a reference clip. The skill guides frame-by-frame reference study, script and shot planning, character and camera animation, illustrated settings, Kokoro narration and dialogue, mobile captions, music, foley, and a checked export.
 
 ## Featured film · After the Drop
 
@@ -43,9 +43,11 @@ Give the agent a subject, a situation, and any constraints on runtime, format, o
 
 > Use $psychobrawl-animation to make a 45-second psychology short about why we keep paying for a bad decision. Use a character-driven setup, an animated prop close-up, and a mobile-friendly vertical export.
 
-> Use $psychobrawl-animation to make an original dialogue-led boxing short. Show the same arena from the ring and the corner, then end outside the venue. Use Kokoro voices and an original score.
+> Use $psychobrawl-animation to make an original dialogue-led boxing short. Show the same arena from the ring and the corner, then end outside the venue. Use an original score.
 
-The skill defaults to 1080 × 1920 at 30 fps for shorts and uses the image, voice, and animation tools available to the agent. The bundled utilities need Python 3, FFmpeg, and FFprobe.
+The skill defaults to 1080 × 1920 at 30 fps for shorts and to **Kokoro-82M** for generated narration and dialogue. Kokoro runs locally once the ONNX model and voice pack are available. The voice helper produces one WAV per line and a timing manifest for editing and captions. [Set up Kokoro](skills/psychobrawl-animation/references/kokoro.md)
+
+The skill guides an agent through production using the image, animation, and rendering tools it can access. The frame and export tools need Python 3, FFmpeg, and FFprobe.
 
 ## Workflow and tools
 
@@ -53,4 +55,5 @@ The skill defaults to 1080 × 1920 at 30 fps for shorts and uses the image, voic
 - [Format and reference guide](skills/psychobrawl-animation/references/formats.md) for sports narratives, fictional action, boxing psychology, and concept shorts.
 - [Production guide](skills/psychobrawl-animation/references/production.md) covering shot plans, performance, sound, and typography.
 - [Reference frame indexer](skills/psychobrawl-animation/scripts/reference_frames.py) for a timestamped CSV and optional contact sheets.
+- [Kokoro voice renderer](skills/psychobrawl-animation/scripts/render_kokoro.py) for local narration, character voices, and measured take lengths.
 - [MP4 exporter](skills/psychobrawl-animation/scripts/export_mp4.py) for a checked H.264 and stereo AAC encode from numbered frames and a finished mix.
