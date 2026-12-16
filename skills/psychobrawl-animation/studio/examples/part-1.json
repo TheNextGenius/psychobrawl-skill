@@ -1,0 +1,435 @@
+{
+  "rows": [
+    {
+      "id": "cold",
+      "start": 0.0,
+      "frames": 171,
+      "speaker": "n",
+      "at": 0.1,
+      "speech": 2.432,
+      "line": "Three nights after my sister’s murder,",
+      "duration": 2.85,
+      "taps": []
+    },
+    {
+      "id": "door",
+      "start": 2.85,
+      "frames": 210,
+      "speaker": "n",
+      "at": 2.87,
+      "speech": 2.6666666666666665,
+      "line": "someone came to my door|wearing her scarf.",
+      "duration": 3.5,
+      "taps": []
+    },
+    {
+      "id": "wool",
+      "start": 6.35,
+      "frames": 168,
+      "speaker": "n",
+      "at": 6.47,
+      "speech": 1.7066666666666668,
+      "line": "I knew that yellow wool.",
+      "duration": 2.8,
+      "taps": []
+    },
+    {
+      "id": "room",
+      "start": 9.15,
+      "frames": 195,
+      "speaker": "n",
+      "at": 9.280000000000001,
+      "speech": 1.9626666666666666,
+      "line": "I’d seen it soaked in her blood.",
+      "duration": 3.25,
+      "taps": []
+    },
+    {
+      "id": "knock",
+      "start": 12.4,
+      "frames": 204,
+      "speaker": "n",
+      "at": 12.44,
+      "speech": 1.28,
+      "line": "Then I heard it.",
+      "duration": 3.4,
+      "taps": [
+        1.7166666666666666,
+        2.05,
+        2.933333333333333
+      ]
+    },
+    {
+      "id": "hand",
+      "start": 15.8,
+      "frames": 195,
+      "speaker": "n",
+      "at": 15.8,
+      "speech": 1.6426666666666667,
+      "line": "I almost let him in.",
+      "duration": 3.25,
+      "taps": []
+    },
+    {
+      "id": "count",
+      "start": 19.05,
+      "frames": 120,
+      "speaker": "n",
+      "at": 19.13,
+      "speech": 1.4506666666666668,
+      "line": "Until I counted.",
+      "duration": 2.0,
+      "taps": []
+    },
+    {
+      "id": "kids",
+      "start": 21.05,
+      "frames": 221,
+      "speaker": "n",
+      "at": 21.12,
+      "speech": 2.944,
+      "line": "Growing up, June and I|shared a bedroom wall.",
+      "duration": 3.683333333333333,
+      "taps": []
+    },
+    {
+      "id": "ask",
+      "start": 24.733333333333334,
+      "frames": 142,
+      "speaker": "j",
+      "at": 25.813333333333333,
+      "speech": 0.9173333333333333,
+      "line": "You awake?",
+      "duration": 2.3666666666666667,
+      "taps": [
+        0.23333333333333334,
+        0.5666666666666667
+      ]
+    },
+    {
+      "id": "reply",
+      "start": 27.1,
+      "frames": 141,
+      "speaker": "b",
+      "at": 27.970000000000002,
+      "speech": 1.0026666666666666,
+      "line": "Yeah. I’m here.",
+      "duration": 2.35,
+      "taps": [
+        0.4666666666666667
+      ]
+    },
+    {
+      "id": "adult",
+      "start": 29.45,
+      "frames": 237,
+      "speaker": "n",
+      "at": 29.57,
+      "speech": 3.2213333333333334,
+      "line": "We still did it as adults.|Even the night she died.",
+      "duration": 3.95,
+      "taps": [
+        1.4833333333333334,
+        1.8166666666666667,
+        2.7333333333333334
+      ]
+    },
+    {
+      "id": "listener",
+      "start": 33.4,
+      "frames": 195,
+      "speaker": "n",
+      "at": 33.49,
+      "speech": 1.856,
+      "line": "Somebody else was listening.",
+      "duration": 3.25,
+      "taps": []
+    },
+    {
+      "id": "fast",
+      "start": 36.65,
+      "frames": 213,
+      "speaker": "n",
+      "at": 36.68,
+      "speech": 2.2613333333333334,
+      "line": "He’d memorized the rhythm perfectly.",
+      "duration": 3.55,
+      "taps": [
+        2.1333333333333333,
+        2.45,
+        3.3333333333333335
+      ]
+    },
+    {
+      "id": "mistake",
+      "start": 40.2,
+      "frames": 141,
+      "speaker": "n",
+      "at": 40.27,
+      "speech": 1.9413333333333334,
+      "line": "But June only knocked twice.",
+      "duration": 2.35,
+      "taps": [
+        1.7,
+        2.0166666666666666
+      ]
+    },
+    {
+      "id": "mine",
+      "start": 42.55,
+      "frames": 213,
+      "speaker": "n",
+      "at": 42.739999999999995,
+      "speech": 1.6426666666666667,
+      "line": "That third knock was mine.",
+      "duration": 3.55,
+      "taps": [
+        2.0833333333333335
+      ]
+    },
+    {
+      "id": "back",
+      "start": 46.1,
+      "frames": 194,
+      "speaker": "n",
+      "at": 46.190000000000005,
+      "speech": 1.7706666666666666,
+      "line": "I backed away from the door.",
+      "duration": 3.2333333333333334,
+      "taps": []
+    },
+    {
+      "id": "wall",
+      "start": 49.333333333333336,
+      "frames": 198,
+      "speaker": "n",
+      "at": 50.79333333333334,
+      "speech": 1.2373333333333334,
+      "line": "Two more knocks.",
+      "duration": 3.3,
+      "taps": [
+        0.38333333333333336,
+        0.7
+      ]
+    },
+    {
+      "id": "empty",
+      "start": 52.63333333333333,
+      "frames": 219,
+      "speaker": "n",
+      "at": 52.63333333333333,
+      "speech": 3.328,
+      "line": "This time, through the wall.|From June’s empty room.",
+      "duration": 3.65,
+      "taps": []
+    },
+    {
+      "id": "response",
+      "start": 56.28333333333333,
+      "frames": 192,
+      "speaker": "n",
+      "at": 56.38333333333333,
+      "speech": 1.984,
+      "line": "I know. I shouldn’t have answered.",
+      "duration": 3.2,
+      "taps": [
+        2.5833333333333335
+      ]
+    },
+    {
+      "id": "name",
+      "start": 59.483333333333334,
+      "frames": 138,
+      "speaker": "g",
+      "at": 60.053333333333335,
+      "speech": 0.5973333333333334,
+      "line": "Ben?",
+      "duration": 2.3,
+      "taps": []
+    },
+    {
+      "id": "warning",
+      "start": 61.78333333333333,
+      "frames": 180,
+      "speaker": "g",
+      "at": 61.96333333333333,
+      "speech": 1.6426666666666667,
+      "line": "He’s not outside anymore.",
+      "duration": 3.0,
+      "taps": []
+    },
+    {
+      "id": "reveal",
+      "start": 64.78333333333333,
+      "frames": 198,
+      "speaker": "",
+      "at": 64.78333333333333,
+      "speech": 0,
+      "line": "",
+      "duration": 3.3,
+      "taps": []
+    }
+  ],
+  "frames": 4085,
+  "dur": 68.08333333333333,
+  "caps": [
+    [
+      0.1,
+      2.692,
+      "Three nights after my sister’s murder,",
+      "n"
+    ],
+    [
+      2.87,
+      4.433687943262411,
+      "someone came to my door",
+      "n"
+    ],
+    [
+      4.433687943262411,
+      5.696666666666666,
+      "wearing her scarf.",
+      "n"
+    ],
+    [
+      6.47,
+      8.336666666666666,
+      "I knew that yellow wool.",
+      "n"
+    ],
+    [
+      9.280000000000001,
+      11.402666666666669,
+      "I’d seen it soaked in her blood.",
+      "n"
+    ],
+    [
+      12.44,
+      13.879999999999999,
+      "Then I heard it.",
+      "n"
+    ],
+    [
+      15.8,
+      17.602666666666668,
+      "I almost let him in.",
+      "n"
+    ],
+    [
+      19.13,
+      20.740666666666666,
+      "Until I counted.",
+      "n"
+    ],
+    [
+      21.12,
+      22.672,
+      "Growing up, June and I",
+      "n"
+    ],
+    [
+      22.672,
+      24.224,
+      "shared a bedroom wall.",
+      "n"
+    ],
+    [
+      25.813333333333333,
+      26.890666666666664,
+      "You awake?",
+      "j"
+    ],
+    [
+      27.970000000000002,
+      29.13266666666667,
+      "Yeah. I’m here.",
+      "b"
+    ],
+    [
+      29.57,
+      31.32104761904762,
+      "We still did it as adults.",
+      "n"
+    ],
+    [
+      31.32104761904762,
+      32.95133333333333,
+      "Even the night she died.",
+      "n"
+    ],
+    [
+      33.49,
+      35.506,
+      "Somebody else was listening.",
+      "n"
+    ],
+    [
+      36.68,
+      39.101333333333336,
+      "He’d memorized the rhythm perfectly.",
+      "n"
+    ],
+    [
+      40.27,
+      42.37133333333334,
+      "But June only knocked twice.",
+      "n"
+    ],
+    [
+      42.739999999999995,
+      44.54266666666666,
+      "That third knock was mine.",
+      "n"
+    ],
+    [
+      46.190000000000005,
+      48.12066666666667,
+      "I backed away from the door.",
+      "n"
+    ],
+    [
+      50.79333333333334,
+      52.19066666666667,
+      "Two more knocks.",
+      "n"
+    ],
+    [
+      52.63333333333333,
+      54.53031578947368,
+      "This time, through the wall.",
+      "n"
+    ],
+    [
+      54.53031578947368,
+      56.12133333333333,
+      "From June’s empty room.",
+      "n"
+    ],
+    [
+      56.38333333333333,
+      58.52733333333333,
+      "I know. I shouldn’t have answered.",
+      "n"
+    ],
+    [
+      60.053333333333335,
+      60.81066666666667,
+      "Ben?",
+      "g"
+    ],
+    [
+      61.96333333333333,
+      63.766,
+      "He’s not outside anymore.",
+      "g"
+    ]
+  ],
+  "cast": {
+    "n": "am_michael",
+    "j": "af_heart",
+    "b": "am_puck",
+    "g": "af_bella"
+  },
+  "title": "The Third Knock",
+  "episode": 1
+}

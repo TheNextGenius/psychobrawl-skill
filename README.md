@@ -1,10 +1,39 @@
 # PsychoBrawl Animation
 
-**The production workflow behind PsychoBrawl's stick-figure films, boxing stories, and psychology shorts.**
+**Make cinematic stick-figure films with an agent skill, a local renderer and Kokoro-82M voices.**
 
 Made by [TheNextGenius](https://github.com/TheNextGenius).
 
 Give an agent a brief or a reference clip. The skill guides frame-by-frame reference study, script and shot planning, character and camera animation, illustrated settings, Kokoro narration and dialogue, mobile captions, music, foley, and a checked export.
+
+## Watch the films
+
+Three nights after June’s murder, a stranger arrives wearing her scarf. Listen for which side of the wall the answer comes from. Part II picks up in the same room. Both episodes contain stylized blood and horror. The two sports and psychology shorts show how a sound can trigger a memory or a habit.
+
+| The Third Knock | Part II | Seeing Red | The Twelve-Minute Check |
+| :---: | :---: | :---: | :---: |
+| [<img src="assets/third-knock.jpg" width="168" alt="The Third Knock cover">](assets/third-knock.mp4?raw=true) | [<img src="assets/third-knock-ii.jpg" width="168" alt="Part II cover">](assets/third-knock-ii.mp4?raw=true) | [<img src="assets/seeing-red.jpg" width="168" alt="Seeing Red cover">](assets/seeing-red.mp4?raw=true) | [<img src="assets/twelve-minute-check.jpg" width="168" alt="The Twelve-Minute Check cover">](assets/twelve-minute-check.mp4?raw=true) |
+| [MP4 · 68 s](assets/third-knock.mp4?raw=true) · [SRT](assets/third-knock.srt) | [MP4 · 87 s](assets/third-knock-ii.mp4?raw=true) · [SRT](assets/third-knock-ii.srt) | [MP4 · 70 s](assets/seeing-red.mp4?raw=true) · [SRT](assets/seeing-red.srt) | [MP4 · 61 s](assets/twelve-minute-check.mp4?raw=true) · [SRT](assets/twelve-minute-check.srt) |
+
+These complete gallery copies run at 540 × 960 and 60 fps to keep downloads small. Studio defaults to **1080 × 1920 at 60 fps**.
+
+## Make your first short
+
+[Open the Studio setup guide](skills/psychobrawl-animation/studio/README.md) · [Edit the starter](skills/psychobrawl-animation/studio/examples/starter.json) · [Study the series](skills/psychobrawl-animation/references/series.md)
+
+The included *Night Shift* project runs locally. Change the dialogue, cast, tempo, camera positions and knock timing in JSON. The two complete *Third Knock* edits include the character rig, scene animation, sound cues and caption code. New locations and choreography can be drawn in JavaScript.
+
+From the repository root, preview the starter with Node.js 20+, Python 3.11+ and the [fonts listed in Studio](skills/psychobrawl-animation/studio/README.md).
+
+```sh
+cd skills/psychobrawl-animation/studio
+npm ci
+python3 make.py first-board --board
+```
+
+Open `first-board/shots.jpg`. For a voiced MP4, follow the Studio guide to install FFmpeg, Python dependencies and the two Kokoro model files. Installing the agent skill alone leaves these dependencies to be set up separately.
+
+> Use $psychobrawl-animation to make an original 45-second mystery. Start with a silent hallway, repeat one sound with a new meaning, and end on the lead’s decision. Use the Studio rig, Kokoro voices, shadowed captions and a checked 60 fps export.
 
 ## Featured film · After the Drop
 
@@ -45,7 +74,7 @@ Give the agent a subject, a situation, and any constraints on runtime, format, o
 
 > Use $psychobrawl-animation to make an original dialogue-led boxing short. Show the same arena from the ring and the corner, then end outside the venue. Use an original score.
 
-The skill defaults to 1080 × 1920 at 30 fps for shorts and to **Kokoro-82M** for generated narration and dialogue. Kokoro runs locally once the ONNX model and voice pack are available. The voice helper produces one WAV per line and a timing manifest for editing and captions. [Set up Kokoro](skills/psychobrawl-animation/references/kokoro.md)
+The skill defaults to 1080 × 1920 at 60 fps for shorts and to **Kokoro-82M** for generated narration and dialogue. Kokoro runs locally once the ONNX model and voice pack are available. The voice helper produces one WAV per line and a timing manifest for editing and captions. [Set up Kokoro](skills/psychobrawl-animation/references/kokoro.md)
 
 The skill guides an agent through production using the image, animation, and rendering tools it can access. The frame and export tools need Python 3, FFmpeg, and FFprobe.
 

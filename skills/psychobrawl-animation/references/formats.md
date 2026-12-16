@@ -4,6 +4,7 @@ Choose the format that fits the brief. Keep the story, design, and staging origi
 
 | Format | Project example | What to build |
 | --- | --- | --- |
+| Psychological horror series | *The Third Knock* I and II | Follow the [series notes](series.md) for a recurring clue, a change in meaning and a matched opening for the sequel. |
 | Dialogue-led narrative | *After the Drop* | A decision with consequences, a distinctive voice for each speaker, several locations, and a recurring sound that changes meaning across the story. |
 | Boxing character drama | *The Red Stool* | A ring sequence followed by a contrasting private moment. Use proximity, eyelines, crowd ambience, and quieter dialogue to make the change in stakes visible. |
 | Action-led stick-figure film | *Last Train* | A legible location, contrasting silhouettes, deliberate anticipation and recovery, a few purposeful camera cuts, and rhythmic sound. Stage the scene as fictional sports action. |

@@ -1,13 +1,17 @@
 ---
 name: psychobrawl-animation
-description: Create original cinematic stick-figure videos for PsychoBrawl-style psychology explainers, boxing stories, sports action, and dialogue-led films. Use for frame-by-frame reference analysis, character and camera animation, painted environments, Kokoro narration, mobile captions, sound design, and checked video export.
+description: Create original cinematic stick-figure videos for PsychoBrawl-style psychology explainers, boxing stories, sports action, psychological horror, sequels and dialogue-led films. Use for frame-by-frame reference analysis, character and camera animation, painted environments, Kokoro narration, mobile captions, sound design, and checked video export.
 metadata:
   author: TheNextGenius
 ---
 
 # PsychoBrawl Animation
 
-Create a film with a clear character decision and a visible consequence. Default to a 1080 × 1920, 30 fps MP4 for a short-form brief. For a long-form or landscape brief, carry the requested aspect ratio through framing, caption placement, and export. Use a longer runtime when the story needs it. Use the user's aspect ratio, delivery format, and soundtrack preferences when given.
+Create a film with a clear character decision and a visible consequence. Default to a 1080 × 1920, 60 fps MP4 with the [minimalist motion profile](references/minimalist-motion.md) for a short-form PsychoBrawl brief. For a long-form or landscape brief, carry the requested aspect ratio through framing, caption placement, and export. Use a longer runtime when the story needs it. Use the user's aspect ratio, delivery format, and soundtrack preferences when given.
+
+## Use the included renderer
+
+For a minimalist short or a continuation, read the [series notes](references/series.md) and [Studio guide](studio/README.md). Work in a project copy. Start an original story from [the editable shot list](studio/examples/starter.json). Run the storyboard first, review the poses and captions, then render with Kokoro. Use the two complete episode edits to study continuity, voice casting, prop animation and sound cues. Extend the drawing and score code for scenes the starter lacks. Keep the story and visual choices specific to the new brief.
 
 ## Pick a format and study references
 
@@ -21,10 +25,10 @@ Use [the format guide](references/formats.md) to select the story structure and 
 
 ## Build and animate
 
-- Make original painted environment plates with visible ground planes, enough overlap for camera moves, and open space around the cast. Use the available image tool where suitable. Keep useful props on separate layers so a hand can carry or release them.
-- Draw characters as expressive stick figures with distinctive silhouettes. Keep hair, clothing, stance, and height consistent across shots. Animate breath, gaze, limbs, hair follow-through, contact shadows, and lip movement at the level the shot can show.
+- For the minimalist profile, make original simplified illustrated environments with clean contours, coherent perspective, separate foreground furniture and visible ground planes. Keep enough scene area for camera moves and open space around the cast. Use painterly environments when the brief specifically chooses that look. Use the available image tool where suitable. Keep useful props on separate layers so a hand can carry or release them.
+- Use the [minimalist motion profile](references/minimalist-motion.md) for faceless round heads, narrow torsos and slim rounded limbs. Express emotion through body acting. Preserve proportions, stance, silhouette cues and height across shots. When a different character treatment is requested, keep its facial features, hair and clothing consistent. Animate appropriate secondary movement and shadows without adding unnecessary visual detail.
 - Block readable silhouettes, prop contacts, weight shifts, and screen direction at thumbnail size before adding particles, camera shake, or texture. Use wide shots for geography and tight shots for reactions, object details, and silence.
-- Compose captions as short spoken phrases. Keep important details clear of the caption region. Use warm italic emphasis sparingly and a soft translucent shadow behind caption text. Check the typography on both bright and dark frames.
+- Compose captions as short spoken phrases. Keep important details clear of the caption region. Use bold text, a translucent backing and a soft drop shadow. Emphasize one clue at a time. Check the typography on both bright and dark frames.
 - Score the arc with a recurring motif, a rhythmic bed where the pace calls for it, and room for dialogue. Place foley on visible action frames and lower the bed under speech. Use original or appropriately licensed audio and imagery.
 
 ## Render and deliver
@@ -33,7 +37,7 @@ Use [the format guide](references/formats.md) to select the story structure and 
 2. Render the complete picture and stereo mix. For numbered PNG frames and a mixed WAV, use the bundled script:
 
    ```sh
-   python3 scripts/export_mp4.py frames mix.wav film.mp4
+   python3 scripts/export_mp4.py frames mix.wav film.mp4 --fps 60 --size 1080x1920
    ```
 
    Frame files use `frame-000000.png`, starting at zero. Use `--fps` and `--size` if the brief changes the format. The script needs Python 3, FFmpeg with libx264 and AAC, and FFprobe. It checks stream properties and decodes the finished MP4 before saving it.

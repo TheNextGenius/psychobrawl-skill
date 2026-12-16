@@ -1,0 +1,566 @@
+{
+  "rows": [
+    {
+      "id": "behind",
+      "start": 0.0,
+      "frames": 256,
+      "speaker": "n",
+      "at": 0.09,
+      "speech": 3.8613333333333335,
+      "line": "The man who murdered my sister|was standing right behind me.",
+      "duration": 4.266666666666667,
+      "taps": []
+    },
+    {
+      "id": "plead",
+      "start": 4.266666666666667,
+      "frames": 140,
+      "speaker": "m",
+      "at": 4.526666666666666,
+      "speech": 1.7493333333333334,
+      "line": "Please. You have to help me.",
+      "duration": 2.3333333333333335,
+      "taps": []
+    },
+    {
+      "id": "ring",
+      "start": 6.6,
+      "frames": 159,
+      "speaker": "n",
+      "at": 6.739999999999999,
+      "speech": 1.28,
+      "line": "His phone lit up.",
+      "duration": 2.65,
+      "taps": []
+    },
+    {
+      "id": "caller",
+      "start": 9.25,
+      "frames": 149,
+      "speaker": "n",
+      "at": 9.34,
+      "speech": 1.2373333333333334,
+      "line": "It was June.",
+      "duration": 2.4833333333333334,
+      "taps": []
+    },
+    {
+      "id": "dead",
+      "start": 11.733333333333333,
+      "frames": 201,
+      "speaker": "m",
+      "at": 11.823333333333332,
+      "speech": 2.3253333333333335,
+      "line": "I smashed her phone|the night I killed her.",
+      "duration": 3.35,
+      "taps": []
+    },
+    {
+      "id": "order",
+      "start": 15.083333333333334,
+      "frames": 219,
+      "speaker": "m",
+      "at": 15.143333333333334,
+      "speech": 2.7733333333333334,
+      "line": "She said if I came here|and knocked three times,",
+      "duration": 3.65,
+      "taps": [
+        2.316666666666667,
+        2.6333333333333333,
+        3.533333333333333
+      ]
+    },
+    {
+      "id": "stop",
+      "start": 18.733333333333334,
+      "frames": 149,
+      "speaker": "m",
+      "at": 18.773333333333333,
+      "speech": 1.408,
+      "line": "she’d stop calling.",
+      "duration": 2.4833333333333334,
+      "taps": []
+    },
+    {
+      "id": "pick",
+      "start": 21.216666666666665,
+      "frames": 156,
+      "speaker": "n",
+      "at": 21.246666666666666,
+      "speech": 1.472,
+      "line": "He put her on speaker.",
+      "duration": 2.6,
+      "taps": []
+    },
+    {
+      "id": "close",
+      "start": 23.816666666666666,
+      "frames": 206,
+      "speaker": "g",
+      "at": 24.366666666666667,
+      "speech": 1.8773333333333333,
+      "line": "Ben? Bring him closer.",
+      "duration": 3.433333333333333,
+      "taps": []
+    },
+    {
+      "id": "mark",
+      "start": 27.25,
+      "frames": 196,
+      "speaker": "n",
+      "at": 27.3,
+      "speech": 2.816,
+      "line": "On my side of the wall,|a handprint appeared.",
+      "duration": 3.2666666666666666,
+      "taps": []
+    },
+    {
+      "id": "turn",
+      "start": 30.516666666666666,
+      "frames": 145,
+      "speaker": "n",
+      "at": 30.576666666666664,
+      "speech": 1.3653333333333333,
+      "line": "I stepped aside.",
+      "duration": 2.4166666666666665,
+      "taps": []
+    },
+    {
+      "id": "listen",
+      "start": 32.93333333333333,
+      "frames": 135,
+      "speaker": "b",
+      "at": 33.08333333333333,
+      "speech": 1.3013333333333332,
+      "line": "She wants you to listen.",
+      "duration": 2.25,
+      "taps": []
+    },
+    {
+      "id": "walk",
+      "start": 35.18333333333333,
+      "frames": 179,
+      "speaker": "n",
+      "at": 35.30333333333333,
+      "speech": 1.6853333333333333,
+      "line": "He put his ear to the wall.",
+      "duration": 2.9833333333333334,
+      "taps": []
+    },
+    {
+      "id": "pair",
+      "start": 38.166666666666664,
+      "frames": 148,
+      "speaker": "",
+      "at": 38.166666666666664,
+      "speech": 0,
+      "line": "",
+      "duration": 2.466666666666667,
+      "taps": [
+        0.5,
+        0.8333333333333334
+      ]
+    },
+    {
+      "id": "third",
+      "start": 40.63333333333333,
+      "frames": 185,
+      "speaker": "n",
+      "at": 40.693333333333335,
+      "speech": 1.8133333333333332,
+      "line": "I gave her the third knock.",
+      "duration": 3.0833333333333335,
+      "taps": [
+        2.4166666666666665
+      ]
+    },
+    {
+      "id": "grab",
+      "start": 43.71666666666667,
+      "frames": 189,
+      "speaker": "",
+      "at": 43.71666666666667,
+      "speech": 0,
+      "line": "",
+      "duration": 3.15,
+      "taps": []
+    },
+    {
+      "id": "left",
+      "start": 46.86666666666667,
+      "frames": 188,
+      "speaker": "n",
+      "at": 46.92166666666667,
+      "speech": 2.368,
+      "line": "The scarf hit the floor.|He didn’t.",
+      "duration": 3.1333333333333333,
+      "taps": []
+    },
+    {
+      "id": "ease",
+      "start": 50.0,
+      "frames": 162,
+      "speaker": "n",
+      "at": 50.08,
+      "speech": 1.3866666666666667,
+      "line": "I thought we were done.",
+      "duration": 2.7,
+      "taps": []
+    },
+    {
+      "id": "name",
+      "start": 52.7,
+      "frames": 146,
+      "speaker": "g",
+      "at": 53.190000000000005,
+      "speech": 0.5973333333333334,
+      "line": "Ben?",
+      "duration": 2.433333333333333,
+      "taps": []
+    },
+    {
+      "id": "question",
+      "start": 55.13333333333333,
+      "frames": 238,
+      "speaker": "g",
+      "at": 55.27333333333333,
+      "speech": 2.474666666666667,
+      "line": "How long did you stand|outside my door?",
+      "duration": 3.966666666666667,
+      "taps": []
+    },
+    {
+      "id": "memory",
+      "start": 59.1,
+      "frames": 186,
+      "speaker": "n",
+      "at": 59.2,
+      "speech": 2.474666666666667,
+      "line": "I never told the police|I was home.",
+      "duration": 3.1,
+      "taps": []
+    },
+    {
+      "id": "cry",
+      "start": 62.2,
+      "frames": 146,
+      "speaker": "j",
+      "at": 62.36,
+      "speech": 1.408,
+      "line": "Ben! Open the door!",
+      "duration": 2.433333333333333,
+      "taps": []
+    },
+    {
+      "id": "hide",
+      "start": 64.63333333333334,
+      "frames": 219,
+      "speaker": "n",
+      "at": 64.67333333333335,
+      "speech": 2.816,
+      "line": "I was so scared he’d hear me,|I didn’t move.",
+      "duration": 3.65,
+      "taps": []
+    },
+    {
+      "id": "time",
+      "start": 68.28333333333333,
+      "frames": 165,
+      "speaker": "g",
+      "at": 68.64333333333333,
+      "speech": 1.0666666666666667,
+      "line": "Eleven minutes.",
+      "duration": 2.75,
+      "taps": []
+    },
+    {
+      "id": "again",
+      "start": 71.03333333333333,
+      "frames": 168,
+      "speaker": "n",
+      "at": 71.12333333333333,
+      "speech": 1.3653333333333333,
+      "line": "She knocked twice.",
+      "duration": 2.8,
+      "taps": [
+        1.6833333333333333,
+        2.033333333333333
+      ]
+    },
+    {
+      "id": "grip",
+      "start": 73.83333333333333,
+      "frames": 207,
+      "speaker": "n",
+      "at": 73.88333333333333,
+      "speech": 2.88,
+      "line": "I held my wrists together|so I couldn’t answer.",
+      "duration": 3.45,
+      "taps": []
+    },
+    {
+      "id": "beat",
+      "start": 77.28333333333333,
+      "frames": 150,
+      "speaker": "",
+      "at": 77.28333333333333,
+      "speech": 0,
+      "line": "",
+      "duration": 2.5,
+      "taps": [
+        1.2166666666666666
+      ]
+    },
+    {
+      "id": "chest",
+      "start": 79.78333333333333,
+      "frames": 202,
+      "speaker": "n",
+      "at": 79.82333333333334,
+      "speech": 2.474666666666667,
+      "line": "The third knock came|from inside my chest.",
+      "duration": 3.3666666666666667,
+      "taps": []
+    },
+    {
+      "id": "found",
+      "start": 83.15,
+      "frames": 230,
+      "speaker": "g",
+      "at": 83.47,
+      "speech": 0.832,
+      "line": "There you are.",
+      "duration": 3.8333333333333335,
+      "taps": []
+    }
+  ],
+  "frames": 5219,
+  "dur": 86.98333333333333,
+  "caps": [
+    [
+      0.09,
+      2.1316,
+      "The man who murdered my sister",
+      "n"
+    ],
+    [
+      2.1316,
+      4.1113333333333335,
+      "was standing right behind me.",
+      "n"
+    ],
+    [
+      4.526666666666666,
+      6.436,
+      "Please. You have to help me.",
+      "m"
+    ],
+    [
+      6.739999999999999,
+      8.18,
+      "His phone lit up.",
+      "n"
+    ],
+    [
+      9.34,
+      10.737333333333334,
+      "It was June.",
+      "n"
+    ],
+    [
+      11.823333333333332,
+      12.962444444444444,
+      "I smashed her phone",
+      "m"
+    ],
+    [
+      12.962444444444444,
+      14.308666666666666,
+      "the night I killed her.",
+      "m"
+    ],
+    [
+      15.143333333333334,
+      16.58232704402516,
+      "She said if I came here",
+      "m"
+    ],
+    [
+      16.58232704402516,
+      18.076666666666668,
+      "and knocked three times,",
+      "m"
+    ],
+    [
+      18.773333333333333,
+      20.341333333333335,
+      "she’d stop calling.",
+      "m"
+    ],
+    [
+      21.246666666666666,
+      22.878666666666668,
+      "He put her on speaker.",
+      "n"
+    ],
+    [
+      24.366666666666667,
+      26.404,
+      "Ben? Bring him closer.",
+      "g"
+    ],
+    [
+      27.3,
+      28.84752,
+      "On my side of the wall,",
+      "n"
+    ],
+    [
+      28.84752,
+      30.276,
+      "a handprint appeared.",
+      "n"
+    ],
+    [
+      30.576666666666664,
+      32.102,
+      "I stepped aside.",
+      "n"
+    ],
+    [
+      33.08333333333333,
+      34.544666666666664,
+      "She wants you to listen.",
+      "b"
+    ],
+    [
+      35.30333333333333,
+      37.148666666666664,
+      "He put his ear to the wall.",
+      "n"
+    ],
+    [
+      40.693333333333335,
+      42.66666666666667,
+      "I gave her the third knock.",
+      "n"
+    ],
+    [
+      46.92166666666667,
+      48.31,
+      "The scarf hit the floor.",
+      "n"
+    ],
+    [
+      48.44,
+      49.69,
+      "He didn’t.",
+      "n"
+    ],
+    [
+      50.08,
+      51.626666666666665,
+      "I thought we were done.",
+      "n"
+    ],
+    [
+      53.190000000000005,
+      53.94733333333334,
+      "Ben?",
+      "g"
+    ],
+    [
+      55.27333333333333,
+      56.77030303030303,
+      "How long did you stand",
+      "g"
+    ],
+    [
+      56.77030303030303,
+      57.908,
+      "outside my door?",
+      "g"
+    ],
+    [
+      59.2,
+      60.912533333333336,
+      "I never told the police",
+      "n"
+    ],
+    [
+      60.912533333333336,
+      61.83466666666667,
+      "I was home.",
+      "n"
+    ],
+    [
+      62.36,
+      63.928,
+      "Ben! Open the door!",
+      "j"
+    ],
+    [
+      64.67333333333335,
+      66.61684353741498,
+      "I was so scared he’d hear me,",
+      "n"
+    ],
+    [
+      66.61684353741498,
+      67.64933333333335,
+      "I didn’t move.",
+      "n"
+    ],
+    [
+      68.64333333333333,
+      69.87,
+      "Eleven minutes.",
+      "g"
+    ],
+    [
+      71.12333333333333,
+      72.64866666666667,
+      "She knocked twice.",
+      "n"
+    ],
+    [
+      73.88333333333333,
+      75.52025641025641,
+      "I held my wrists together",
+      "n"
+    ],
+    [
+      75.52025641025641,
+      76.92333333333333,
+      "so I couldn’t answer.",
+      "n"
+    ],
+    [
+      79.82333333333334,
+      81.11263829787235,
+      "The third knock came",
+      "n"
+    ],
+    [
+      81.11263829787235,
+      82.45800000000001,
+      "from inside my chest.",
+      "n"
+    ],
+    [
+      83.47,
+      84.462,
+      "There you are.",
+      "g"
+    ]
+  ],
+  "cast": {
+    "n": "am_michael",
+    "g": "af_bella",
+    "m": "am_eric",
+    "b": "am_puck",
+    "j": "af_heart"
+  },
+  "title": "The Third Knock II",
+  "episode": 2
+}

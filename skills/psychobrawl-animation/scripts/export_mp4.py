@@ -79,7 +79,7 @@ def main():
     parser.add_argument("frames", type=Path, help="Directory containing frame-000000.png onward")
     parser.add_argument("mix", type=Path, help="Final audio mix")
     parser.add_argument("output", type=Path, help="Destination MP4")
-    parser.add_argument("--fps", type=Fraction, default=Fraction(30))
+    parser.add_argument("--fps", type=Fraction, default=Fraction(60))
     parser.add_argument("--size", default="1080x1920")
     args = parser.parse_args()
     match = re.fullmatch(r"([0-9]+)x([0-9]+)", args.size)

@@ -1,0 +1,28 @@
+{
+  "title": "Night Shift",
+  "cast": {"narrator": "am_michael", "g": "af_bella"},
+  "bpm": 132,
+  "shots": [
+    {
+      "shot": "walk", "seconds": 2.7,
+      "line": "I work nights at an empty hotel.",
+      "from": [-45, -213, 1.04], "to": [25, -200, 1.22]
+    },
+    {
+      "shot": "window", "seconds": 2.3,
+      "line": "Room nine is sealed.", "highlight": "sealed.",
+      "from": [80, -267, 1.72], "to": [71, -268, 2.2, 0.04]
+    },
+    {
+      "shot": "knock", "seconds": 2,
+      "side": 1, "taps": [0.55, 0.89],
+      "from": [85, -232, 1.6], "to": [64, -249, 2.28]
+    },
+    {
+      "shot": "reveal", "seconds": 3.25,
+      "speaker": "g", "line": "Then why are you in my room?",
+      "delay": 0.22,
+      "from": [100, -237, 2.2], "to": [193, -193, 1.09, 0.035]
+    }
+  ]
+}
